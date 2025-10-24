@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infográfico: Política de Latência FEJERS 2023</title>
+    <!-- Carregando o Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Carregando a fonte Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        /* Aplicando a fonte Inter como padrão */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Classe para setas do infográfico de processo */
+        .arrow-right::after {
+            content: '→';
+            font-size: 2rem;
+            color: #60a5fa; /* text-blue-400 */
+            margin: 0 1rem;
+            display: none; /* Oculto em telas pequenas */
+        }
+        /* Exibe a seta em telas médias e maiores */
+        @media (min-width: 768px) {
+            .arrow-right::after {
+                display: inline-block;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-200 antialiased">
+
+    <!-- Container Principal -->
+    <div class="container mx-auto p-4 md:p-8 max-w-6xl">
+
+        <!-- 1. Cabeçalho -->
+        <header class="text-center mb-12">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-indigo-600 mb-2">
+                Política de Latência e Desfederação 2023
+            </h1>
+            <p class="text-xl text-gray-400">O não cumprimento de obrigações gera consequências graves.</p>
+        </header>
+
+        <!-- 2. O Problema em Números (Estatísticas) -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-center mb-8 text-blue-300">O Problema em Números</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                
+                <!-- Card: Presença em AGs -->
+                <div class="bg-gray-800 p-6 rounded-lg shadow-lg text-center">
+                    <div class="flex justify-center items-center mb-3">
+                        <svg class="w-10 h-10 text-yellow-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        <h3 class="text-xl font-semibold ml-3">Presença em AGs (>75%)</h3>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4 mt-4">
+                        <div>
+                            <div class="text-4xl font-bold text-blue-400">59%</div>
+                            <div class="text-sm text-gray-400">2022</div>
+                        </div>
+                        <div>
+                            <div class="text-4xl font-bold text-yellow-400">58%</div>
+                            <div class="text-sm text-gray-400">2023</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card: Selo EJ -->
+                <div class="bg-gray-800 p-6 rounded-lg shadow-lg text-center">
+                    <div class="flex justify-center items-center mb-3">
+                        <svg class="w-10 h-10 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        <h3 class="text-xl font-semibold ml-3">Envio Selo EJ (Completo)</h3>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4 mt-4">
+                        <div>
+                            <div class="text-4xl font-bold text-blue-400">34%</div>
+                            <div class="text-sm text-gray-400">2022</div>
+                        </div>
+                        <div>
+                            <div class="text-4xl font-bold text-green-400">49%</div>
+                            <div class="text-sm text-gray-400">2023</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card: Anuidade -->
+                <div class="bg-gray-800 p-6 rounded-lg shadow-lg text-center">
+                    <div class="flex justify-center items-center mb-3">
+                        <svg class="w-10 h-10 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        <h3 class="text-xl font-semibold ml-3">Pagamento da Anuidade</h3>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4 mt-4">
+                        <div>
+                            <div class="text-4xl font-bold text-blue-400">86%</div>
+                            <div class="text-sm text-gray-400">2022</div>
+                        </div>
+                        <div>
+                            <div class="text-4xl font-bold text-red-400">66%</div>
+                            <div class="text-sm text-gray-400">2023</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 3. Riscos Reais (Consequências) -->
+        <section class="mb-16 bg-gray-800 rounded-lg p-8 shadow-lg">
+            <h2 class="text-3xl font-bold text-center mb-8 text-red-400">Riscos Reais da Irregularidade</h2>
+            <ul class="space-y-4 max-w-2xl mx-auto">
+                
+                <li class="flex items-center text-lg">
+                    <svg class="w-6 h-6 text-red-500 mr-3 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.332-.266 2.98-1.742 2.98H4.42c-1.476 0-2.492-1.648-1.742-2.98l5.58-9.92zM10 13a1 1 0 110-2 1 1 0 010 2zm-1-8a1 1 0 011 1v3a1 1 0 11-2 0V6a1 1 0 011-1z" clip-rule="evenodd"></path></svg>
+                    Multas na Receita Federal e Finanças do Município.
+                </li>
+                <li class="flex items-center text-lg">
+                    <svg class="w-6 h-6 text-red-500 mr-3 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.332-.266 2.98-1.742 2.98H4.42c-1.476 0-2.492-1.648-1.742-2.98l5.58-9.92zM10 13a1 1 0 110-2 1 1 0 010 2zm-1-8a1 1 0 011 1v3a1 1 0 11-2 0V6a1 1 0 011-1z" clip-rule="evenodd"></path></svg>
+                    Bloqueio para Emissão de Nota Fiscal de Serviço.
+                </li>
+                <li class="flex items-center text-lg">
+                    <svg class="w-6 h-6 text-red-500 mr-3 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.332-.266 2.98-1.742 2.98H4.42c-1.476 0-2.492-1.648-1.742-2.98l5.58-9.92zM10 13a1 1 0 110-2 1 1 0 010 2zm-1-8a1 1 0 011 1v3a1 1 0 11-2 0V6a1 1 0 011-1z" clip-rule="evenodd"></path></svg>
+                    CNPJ Inativo, com multas de R$ 8.000,00 a R$ 12.000,00.
+                </li>
+                <li class="flex items-center text-lg">
+                    <svg class="w-6 h-6 text-red-500 mr-3 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.332-.266 2.98-1.742 2.98H4.42c-1.476 0-2.492-1.648-1.742-2.98l5.58-9.92zM10 13a1 1 0 110-2 1 1 0 010 2zm-1-8a1 1 0 011 1v3a1 1 0 11-2 0V6a1 1 0 011-1z" clip-rule="evenodd"></path></svg>
+                    Empresas processadas sem conseguir executar defesa legal.
+                </li>
+            </ul>
+        </section>
+
+        <!-- 4. O Processo (Linha do Tempo) -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-center mb-10 text-blue-300">O Processo: Latência e Desfederação</h2>
+            
+            <div class="flex flex-col md:flex-row justify-between items-center text-center space-y-8 md:space-y-0">
+                
+                <!-- Etapa 1: Pendência -->
+                <div class="flex-1">
+                    <div class="p-4 bg-gray-800 rounded-full w-20 h-20 flex items-center justify-center mx-auto shadow-lg border-2 border-yellow-500">
+                        <svg class="w-10 h-10 text-yellow-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+                    </div>
+                    <h3 class="text-lg font-semibold mt-3">1. Pendência</h3>
+                    <p class="text-sm text-gray-400">Falha em Anuidade, Selo EJ ou Presença.</p>
+                </div>
+
+                <div class="arrow-right"></div>
+
+                <!-- Etapa 2: Latência -->
+                <div class="flex-1">
+                    <div class="p-4 bg-gray-800 rounded-full w-20 h-20 flex items-center justify-center mx-auto shadow-lg border-2 border-orange-500">
+                        <svg class="w-10 h-10 text-orange-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.875 18.825A10.05 10.05 0 0112 19c-1.052 0-2.062-.18-3-.512m5.998-6.084a.996.996 0 00-1.992 0A.996.996 0 0015 12.231m-3.002-1.025a.996.996 0 00-1.992 0A.996.996 0 0012 11.206m-3.002-1.025a.996.996 0 00-1.992 0A.996.996 0 009 10.181M12 4a.996.996 0 01.996.996v.008a.996.996 0 01-1.992 0V4.996A.996.996 0 0112 4z"></path></svg>
+                    </div>
+                    <h3 class="text-lg font-semibold mt-3">2. Processo de Latência</h3>
+                    <p class="text-sm text-gray-400">Direitos suspensos (sem voz, sem voto).</p>
+                </div>
+                
+                <div class="arrow-right"></div>
+
+                <!-- Etapa 3: Prazo Final -->
+                <div class="flex-1">
+                    <div class="p-4 bg-gray-800 rounded-full w-20 h-20 flex items-center justify-center mx-auto shadow-lg border-2 border-red-500">
+                        <svg class="w-10 h-10 text-red-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                    </div>
+                    <h3 class="text-lg font-semibold mt-3">3. Prazo Final</h3>
+                    <p class="text-sm text-gray-400">Regularizar ou justificar até 30/12/2023.</p>
+                </div>
+
+                <div class="arrow-right"></div>
+
+                <!-- Etapa 4: Desfederação -->
+                <div class="flex-1">
+                    <div class="p-4 bg-gray-800 rounded-full w-20 h-20 flex items-center justify-center mx-auto shadow-lg border-2 border-red-800">
+                        <svg class="w-10 h-10 text-red-800" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18.364 18.364A9 9 0 005.636 5.636m12.728 12.728A9 9 0 015.636 5.636m12.728 12.728L5.636 5.636"></path></svg>
+                    </div>
+                    <h3 class="text-lg font-semibold mt-3">4. Desfederação</h3>
+                    <p class="text-sm text-gray-400">Desassociação da rede FEJERS.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Os 3 Pilares -->
+        <section class="mb-8">
+            <h2 class="text-3xl font-bold text-center mb-8 text-blue-300">Os 3 Critérios para Desfederação</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                
+                <!-- Pilar 1: Anuidade -->
+                <div class="bg-gray-800 p-6 rounded-lg shadow-lg border border-gray-700">
+                    <div class="flex items-center mb-3">
+                        <svg class="w-8 h-8 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        <h3 class="text-2xl font-bold ml-3">Anuidade</h3>
+                    </div>
+                    <p class="text-gray-300">O não pagamento da anuidade até a data estipulada no processo de latência (ou sem justificativa aceita) leva à desfederação.</p>
+                </div>
+
+                <!-- Pilar 2: Regulamentação -->
+                <div class="bg-gray-800 p-6 rounded-lg shadow-lg border border-gray-700">
+                    <div class="flex items-center mb-3">
+                        <svg class="w-8 h-8 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"></path></svg>
+                        <h3 class="text-2xl font-bold ml-3">Regulamentação (Selo EJ)</h3>
+                    </div>
+                    <p class="text-gray-300">Não concluir o Selo EJ (parecer "Sucesso" ou "Aprovado") até a data estipulada no processo de latência leva à desfederação.</p>
+                </div>
+
+                <!-- Pilar 3: Presença -->
+                <div class="bg-gray-800 p-6 rounded-lg shadow-lg border border-gray-700">
+                    <div class="flex items-center mb-3">
+                        <svg class="w-8 h-8 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path></svg>
+                        <h3 class="text-2xl font-bold ml-3">Presença do Conselho</h3>
+                    </div>
+                    <p class="text-gray-300">Ter participação menor que 75% nas Assembleias Gerais (AGs) do ano vigente (sem justificativa aceita) leva à desfederação.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 6. Footer / CTA -->
+        <footer class="text-center mt-16 py-8 border-t border-gray-700">
+            <h3 class="text-2xl font-bold text-yellow-400 mb-2">Atenção ao Prazo!</h3>
+            <p class="text-lg text-gray-300">As EJs devem regularizar suas pendências ou enviar justificativas formais até <span class="font-bold">29 de Dezembro de 2023</span>.</p>
+            <p class="text-sm text-gray-500 mt-4">Este é um resumo visual da Política de Latência e Desfederação FEJERS 2023.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
